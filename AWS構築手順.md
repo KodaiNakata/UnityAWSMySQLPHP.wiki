@@ -16,13 +16,27 @@
 ![image](https://user-images.githubusercontent.com/22285365/203498471-0459d410-4849-4546-aa53-c74d09273e74.png)
 - 「ユーザーを追加」をクリック
 ![image](https://user-images.githubusercontent.com/22285365/203498606-9c7ac825-c146-4a76-b17e-71b18d808610.png)
+- ユーザー名の入力とAWSアクセスの種類をチェックする
 
+※パスワード・AWSマネジメントコンソールへのアクセスをチェックした場合はコンソールのパスワードの入力とパスワードのリセットが必要のチェックを実施する
 
-# 1.EC2
+![image](https://user-images.githubusercontent.com/22285365/203499708-2e36c723-f4c1-400e-bbbf-9704bbccf698.png)
+
+- 以下のグループを選択して次へ（※グループがない場合はグループ作成を実施する（個人で作成方法を調べてね））
+
+![image](https://user-images.githubusercontent.com/22285365/203500038-7359f21a-9d63-46b9-a1a4-bdc516fe412c.png)
+
+- タグの追加して次へ（※タグの追加は任意のため飛ばしてもよい）
+![image](https://user-images.githubusercontent.com/22285365/203500978-747c4691-d22e-4bb6-924b-6aa4e6821559.png)
+
+- IAMユーザーの情報に問題がないか確認して「ユーザーの作成」をクリック
+
+- 「成功」と緑色の文字が出たら「csvのダウンロード」をクリックして任意のフォルダにダウンロード後、「閉じる」をクリック
+
+# 1.EC2（IAMユーザーでサインインすること）
 
 ## 1.1インスタンス作成
 - 
-![image](https://user-images.githubusercontent.com/22285365/203484997-37cb745b-29fb-4ddc-9337-1e9adacdbfb0.png)
 
 
 # 2.RDS

@@ -10,7 +10,13 @@
 ![image](https://user-images.githubusercontent.com/22285365/203488334-7ac229bc-f81f-47ed-b17c-18e2287f156e.png)
 
 ## 0.2.IAMユーザーのアカウント作成
--  
+- ルートユーザーでサインインして、以下の「IAM」というサービスを開く（リンクがない場合は検索欄にIAMを入力後に開く） 
+![image](https://user-images.githubusercontent.com/22285365/203493333-def01479-127a-45c9-a599-ace61e6b99ad.png)
+- アクセス管理の「ユーザー」をクリック
+![image](https://user-images.githubusercontent.com/22285365/203498471-0459d410-4849-4546-aa53-c74d09273e74.png)
+- 「ユーザーを追加」をクリック
+![image](https://user-images.githubusercontent.com/22285365/203498606-9c7ac825-c146-4a76-b17e-71b18d808610.png)
+
 
 # 1.EC2
 

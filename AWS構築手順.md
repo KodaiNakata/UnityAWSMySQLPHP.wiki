@@ -190,7 +190,21 @@
 
 - 「systemctl enable httpd」を入力して、Apacheを自動起動するように設定する
 
-## 1.6.EC2にMySQLをインストール
+## 1.6.EC2にPHP-PDOをインストール（PDOクラスを使用しない場合は1.7へ飛ばす）
+
+- TeraTermのコンソール画面で「sudo -i」を入力して、$→#に切り替わることを確認（管理者権限でコマンドを実行できる）
+
+- 「yum install php-pdo」を入力して、「y」を入力する
+
+![image](https://user-images.githubusercontent.com/22285365/213906029-b65e808d-d627-4d57-8aa5-2973aa9a472b.png)
+
+- 「Complete!」と表示されたらOK（PHP-PDOのインストールが完了）
+
+![image](https://user-images.githubusercontent.com/22285365/213906071-23d76d2f-a8b3-462a-9654-1fdce501ab42.png)
+
+- 「systemctl restart httpd」を入力して、Apacheを再起動する
+
+## 1.7.EC2にMySQLをインストール
 
 - TeraTermのコンソール画面で「sudo -i」を入力して、$→#に切り替わることを確認（管理者権限でコマンドを実行できる）
 

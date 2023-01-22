@@ -204,6 +204,20 @@
 
 - 「systemctl restart httpd」を入力して、Apacheを再起動する
 
+## 1.7.EC2にPHP-MySQLをインストール（MySQLを使用しない場合は1.8へ飛ばす）
+
+- TeraTermのコンソール画面で「sudo -i」を入力して、$→#に切り替わることを確認（管理者権限でコマンドを実行できる）
+
+- 「yum install php-mysql」を入力して、「y」を入力する
+
+![image](https://user-images.githubusercontent.com/22285365/213906913-c3010707-21cf-4f74-9ee5-bae4c886ec17.png)
+
+- 「Complete!」と表示されたらOK（PHP-MySQLのインストールが完了）
+
+![image](https://user-images.githubusercontent.com/22285365/213906966-bfab4fed-497c-4cd9-980f-7d131b215c16.png)
+
+- 「systemctl restart httpd」を入力して、Apacheを再起動する
+
 ## 1.7.EC2にMySQLをインストール
 
 - TeraTermのコンソール画面で「sudo -i」を入力して、$→#に切り替わることを確認（管理者権限でコマンドを実行できる）

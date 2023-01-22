@@ -190,6 +190,20 @@
 
 - 「systemctl enable httpd」を入力して、Apacheを自動起動するように設定する
 
+## 1.6.EC2にMySQLをインストール
+
+- TeraTermのコンソール画面で「sudo -i」を入力して、$→#に切り替わることを確認（管理者権限でコマンドを実行できる）
+
+- 「yum install mysql」を入力して、「y」を入力する
+
+![image](https://user-images.githubusercontent.com/22285365/213903978-95eb9b96-e3bb-4f49-802b-80d7172098c1.png)
+
+- 「Complete!」と表示されたらOK（MySQLのインストールが完了）
+
+![image](https://user-images.githubusercontent.com/22285365/213903995-a9d0b03b-bda3-4a53-8efe-4fc9175c2188.png)
+
+- 「systemctl restart httpd」を入力して、Apacheを再起動する
+
 # 2.RDS
 
 ## 2.1.DBの作成

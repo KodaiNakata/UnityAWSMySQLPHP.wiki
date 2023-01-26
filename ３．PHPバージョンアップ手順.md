@@ -1,4 +1,4 @@
-# 1.0.PHPバージョンアップ手順（※AWS構築完了が前提）（参考URL：https://omkz.net/ec2-php8-laravel8/）
+# 1.PHPバージョンアップ手順（※AWS構築完了が前提）（参考URL：https://omkz.net/ec2-php8-laravel8/）
 
 - 「php -v」を打ってPHPのバージョンを確認
 

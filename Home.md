@@ -2,3 +2,5 @@
 
 https://github.com/KodaiNakata/UnityAWSMySQLPHP/wiki/%EF%BC%91%EF%BC%8EAWS%E6%A7%8B%E7%AF%89%E6%89%8B%E9%A0%86
 
+https://github.com/KodaiNakata/UnityAWSMySQLPHP/wiki/%EF%BC%92%EF%BC%8E%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E4%BD%9C%E6%88%90%E6%89%8B%E9%A0%86
+
